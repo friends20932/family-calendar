@@ -6721,9 +6721,9 @@
     {
       "id": "bfb704c0-bd73-4fae-8b75-1f87ff7ae64d",
       "title": "端午節放假",
-      "datetime": "2027-06-09T09:00",
-      "endDatetime": "2027-06-09T10:00",
-      "allDay": false,
+      "datetime": "2027-06-09T00:00",
+      "endDatetime": "2027-06-09T00:00",
+      "allDay": true,
       "url": "",
       "description": "",
       "location": "",
@@ -6738,10 +6738,10 @@
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-11-30T01:23:01.243Z"
     }
