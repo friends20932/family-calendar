@@ -6744,6 +6744,30 @@
       "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-11-30T01:23:01.243Z"
+    },
+    {
+      "id": "f2b12d24-0368-486c-ac42-cf46110ad462",
+      "title": "Long Weekend",
+      "datetime": "2027-07-23T00:00",
+      "endDatetime": "2027-07-23T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "work",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-11-30T01:23:25.531Z"
     }
   ],
   "categories": [
