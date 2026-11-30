@@ -6930,6 +6930,33 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-11-30T01:25:59.866Z"
+    },
+    {
+      "id": "a5e3280d-2039-42ee-82f3-8340eb3704b7",
+      "title": "南台弟兄用餐相調",
+      "datetime": "2026-12-05T17:00",
+      "endDatetime": "2026-12-05T20:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-11-30T07:34:26.094Z"
     }
   ],
   "categories": [
