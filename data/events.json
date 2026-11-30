@@ -2348,7 +2348,8 @@
         "2026-11-19",
         "2026-11-12",
         "2026-11-26",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-10"
       ],
       "createdAt": "2026-06-15T04:17:15.106Z"
     },
@@ -6957,6 +6958,35 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-11-30T07:34:26.094Z"
+    },
+    {
+      "id": "f97d24e1-11a9-41c6-9885-84eee81ec4c6",
+      "title": "青職排",
+      "datetime": "2026-12-10T20:00",
+      "endDatetime": "2026-12-10T21:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "不點家",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "none",
+      "repeat": "none",
+      "repeatEndType": "date",
+      "repeatEndDate": "2026-12-31",
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [
+        4
+      ],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-11-30T07:36:16.931Z"
     }
   ],
   "categories": [
