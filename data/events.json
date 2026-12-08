@@ -7035,6 +7035,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-03T02:10:30.196Z"
+    },
+    {
+      "id": "278e24b7-616f-4c66-ae1d-00150d1639d2",
+      "title": "面試",
+      "datetime": "2026-12-16T14:00",
+      "endDatetime": "2026-12-16T16:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "work",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-08T02:34:16.622Z"
     }
   ],
   "categories": [
