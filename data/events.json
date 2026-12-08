@@ -7059,6 +7059,33 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-08T02:34:16.622Z"
+    },
+    {
+      "id": "335de533-be6f-41ab-af03-205c131f8ffe",
+      "title": "興附讀經排配搭",
+      "datetime": "2026-12-27T18:00",
+      "endDatetime": "2026-12-27T20:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "雯君家",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-08T12:49:16.779Z"
     }
   ],
   "categories": [
@@ -7137,7 +7164,16 @@
       "emoji": "🍟"
     }
   ],
-  "todos": [],
+  "todos": [
+    {
+      "id": "todo_1790757916951_c22w6",
+      "text": "打流感疫苗",
+      "priority": "high",
+      "category": "",
+      "done": false,
+      "createdAt": "2026-09-30T08:45:16.951Z"
+    }
+  ],
   "deletedTodoIds": [
     "todo_1780898283199_cv4to",
     "todo_1780909874416_2qg6o",
