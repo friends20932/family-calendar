@@ -7140,6 +7140,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-08T15:58:06.217Z"
+    },
+    {
+      "id": "88c57a2f-3548-40a7-8e5a-61d082c5f125",
+      "title": "興附讀經家聚會",
+      "datetime": "2026-12-17T17:30",
+      "endDatetime": "2026-12-17T18:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "素賢姊妹家",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-15T02:29:51.468Z"
     }
   ],
   "categories": [
