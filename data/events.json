@@ -7238,6 +7238,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-16T02:16:19.479Z"
+    },
+    {
+      "id": "a63468ff-85d1-48ed-bdf8-f9439e5e7c69",
+      "title": "Gogoro機車保養",
+      "datetime": "2027-01-06T18:00",
+      "endDatetime": "2027-01-06T19:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "family",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-16T12:49:11.345Z"
     }
   ],
   "categories": [
@@ -7316,7 +7340,16 @@
       "emoji": "🍟"
     }
   ],
-  "todos": [],
+  "todos": [
+    {
+      "id": "todo_1790757916951_c22w6",
+      "text": "打流感疫苗",
+      "priority": "high",
+      "category": "",
+      "done": false,
+      "createdAt": "2026-09-30T08:45:16.951Z"
+    }
+  ],
   "deletedTodoIds": [
     "todo_1780898283199_cv4to",
     "todo_1780909874416_2qg6o",
