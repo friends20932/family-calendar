@@ -7214,6 +7214,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-15T02:32:18.770Z"
+    },
+    {
+      "id": "1c45e868-1477-4374-9996-18f7111f8861",
+      "title": "新馬辣",
+      "datetime": "2026-12-18T12:30",
+      "endDatetime": "2026-12-18T14:30",
+      "allDay": false,
+      "url": "https://share.google/WJGq8tYl5WRzVSI6M",
+      "description": "",
+      "location": "新馬辣",
+      "category": "family",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-16T02:16:19.479Z"
     }
   ],
   "categories": [
