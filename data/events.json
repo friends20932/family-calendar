@@ -7262,6 +7262,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-16T12:49:11.345Z"
+    },
+    {
+      "id": "1f42c33c-e0de-449e-b14e-1651e25245f4",
+      "title": "定期洗牙",
+      "datetime": "2027-06-23T09:00",
+      "endDatetime": "2027-06-23T10:00",
+      "allDay": false,
+      "url": "https://share.google/jfOIoJKr3JUJARd6V",
+      "description": "",
+      "location": "科隆白金牙醫",
+      "category": "family",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-17T01:59:28.121Z"
     }
   ],
   "categories": [
@@ -7340,16 +7365,7 @@
       "emoji": "🍟"
     }
   ],
-  "todos": [
-    {
-      "id": "todo_1790757916951_c22w6",
-      "text": "打流感疫苗",
-      "priority": "high",
-      "category": "",
-      "done": false,
-      "createdAt": "2026-09-30T08:45:16.951Z"
-    }
-  ],
+  "todos": [],
   "deletedTodoIds": [
     "todo_1780898283199_cv4to",
     "todo_1780909874416_2qg6o",
