@@ -7314,6 +7314,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-17T02:04:03.356Z"
+    },
+    {
+      "id": "b5024e87-7e35-47aa-834d-e57b824aa26b",
+      "title": "產檢",
+      "datetime": "2027-01-27T09:00",
+      "endDatetime": "2027-01-27T10:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "family",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001",
+        "8e7b5f3e-5f42-4d75-a18c-afeb0a05c6a6"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-17T02:04:24.357Z"
     }
   ],
   "categories": [
