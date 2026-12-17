@@ -7289,6 +7289,31 @@
       "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-17T01:59:28.121Z"
+    },
+    {
+      "id": "afe6c1e6-b63a-40ce-9aae-ca2d32dc0347",
+      "title": "產檢",
+      "datetime": "2027-01-13T13:30",
+      "endDatetime": "2027-01-13T14:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "health",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001",
+        "8e7b5f3e-5f42-4d75-a18c-afeb0a05c6a6"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-17T02:04:03.356Z"
     }
   ],
   "categories": [
