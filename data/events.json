@@ -7265,7 +7265,7 @@
     },
     {
       "id": "1f42c33c-e0de-449e-b14e-1651e25245f4",
-      "title": "定期洗牙",
+      "title": "朝慶、蔚婷定期洗牙",
       "datetime": "2027-06-23T09:00",
       "endDatetime": "2027-06-23T10:00",
       "allDay": false,
@@ -7281,10 +7281,10 @@
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-17T01:59:28.121Z"
     }
