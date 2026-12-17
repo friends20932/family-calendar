@@ -7003,15 +7003,16 @@
       "category": "health",
       "color": null,
       "memberIds": [
-        "b1c23456-0000-0000-0000-000000000001"
+        "b1c23456-0000-0000-0000-000000000001",
+        "8e7b5f3e-5f42-4d75-a18c-afeb0a05c6a6"
       ],
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-03T02:10:14.619Z"
     },
