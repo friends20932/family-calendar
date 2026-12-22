@@ -7364,6 +7364,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-17T02:04:37.481Z"
+    },
+    {
+      "id": "6062cf46-06c0-4025-86e9-7a42dea8e958",
+      "title": "年長聚會司琴服事",
+      "datetime": "2026-12-25T09:00",
+      "endDatetime": "2026-12-25T11:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "復興大樓5樓",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-22T03:54:20.745Z"
     }
   ],
   "categories": [
