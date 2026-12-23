@@ -7556,7 +7556,7 @@
     },
     {
       "id": "a15485cd-ef7c-4247-be06-c32b55d8aeb1",
-      "title": "登峰計劃",
+      "title": "登峰計劃－舊約追求",
       "datetime": "2026-12-23T19:30",
       "endDatetime": "2026-12-23T20:00",
       "allDay": false,
@@ -7571,10 +7571,10 @@
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-23T04:35:47.606Z"
     }
