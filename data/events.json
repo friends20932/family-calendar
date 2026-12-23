@@ -3662,7 +3662,7 @@
       "reminder": "none",
       "repeat": "weekly",
       "repeatEndType": "date",
-      "repeatEndDate": "2026-12-31",
+      "repeatEndDate": "2026-12-29",
       "repeatEndCount": "10",
       "repeatWeeklyDays": [
         3
@@ -7580,6 +7580,32 @@
       "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-23T04:35:47.606Z"
+    },
+    {
+      "id": "eb244730-ed1c-4428-a09f-35041df0c1a8",
+      "title": "登峰計畫－新約追求",
+      "datetime": "2026-12-30T21:30",
+      "endDatetime": "2026-12-30T22:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "none",
+      "repeat": "weekly",
+      "repeatEndType": "date",
+      "repeatEndDate": "2027-06-30",
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [
+        3
+      ],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-23T04:36:38.721Z"
     }
   ],
   "categories": [
