@@ -7474,6 +7474,33 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-23T04:31:01.860Z"
+    },
+    {
+      "id": "64063e14-c62d-4d78-a2e9-adc58cf8edcc",
+      "title": "用餐相調",
+      "datetime": "2026-12-25T17:30",
+      "endDatetime": "2026-12-25T19:30",
+      "allDay": false,
+      "url": "https://share.google/7NnB8IJTACstfWt1T",
+      "description": "",
+      "location": "真珠台灣佳味（台中 LaLaport北館5樓）",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-23T04:32:19.844Z"
     }
   ],
   "categories": [
