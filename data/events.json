@@ -4919,7 +4919,8 @@
       ],
       "repeatMonthlyDate": 1,
       "excludeDates": [
-        "2027-01-02"
+        "2027-01-02",
+        "2026-12-26"
       ],
       "createdAt": "2026-09-29T00:46:52.661Z"
     },
@@ -7417,6 +7418,35 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-23T02:58:04.365Z"
+    },
+    {
+      "id": "399a9d47-0ba5-4542-a217-e58190c392a6",
+      "title": "弟兄禱研背講",
+      "datetime": "2026-12-25T07:00",
+      "endDatetime": "2026-12-25T08:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "date",
+      "repeatEndDate": "2027-01-31",
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [
+        6
+      ],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [
+        "2027-01-02",
+        "2026-12-26"
+      ],
+      "createdAt": "2026-12-23T04:30:04.301Z"
     }
   ],
   "categories": [
