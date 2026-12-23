@@ -7503,6 +7503,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-23T04:32:19.844Z"
+    },
+    {
+      "id": "62db9a0a-e80e-46e4-aa45-1dbfa6232ee9",
+      "title": "朝慶個人私事",
+      "datetime": "2027-01-06T13:00",
+      "endDatetime": "2027-01-06T17:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "family",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-23T04:33:33.870Z"
     }
   ],
   "categories": [
