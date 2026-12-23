@@ -7553,6 +7553,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-23T04:34:22.365Z"
+    },
+    {
+      "id": "a15485cd-ef7c-4247-be06-c32b55d8aeb1",
+      "title": "登峰計劃",
+      "datetime": "2026-12-23T19:30",
+      "endDatetime": "2026-12-23T20:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-23T04:35:47.606Z"
     }
   ],
   "categories": [
