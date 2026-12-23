@@ -1,5 +1,5 @@
 // Service Worker for Family Calendar
-const CACHE_NAME = 'family-calendar-v20';
+const CACHE_NAME = 'family-calendar-v21';
 const ASSETS = [
   './',
   './index.html',

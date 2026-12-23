@@ -674,6 +674,147 @@ body.sidebar-closed #sidebar {
   transition: none !important;
 }
 
+/* ── Event Drag & Resize ─────────────────────────────────── */
+.cal-event-pill.ev-draggable,
+.cal-week-event.ev-draggable,
+.cal-allday-event-bar.ev-draggable {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.cal-event-pill.ev-draggable:active,
+.cal-week-event.ev-draggable:active,
+.cal-allday-event-bar.ev-draggable:active {
+  cursor: grabbing;
+}
+
+body.is-event-dragging,
+body.is-event-dragging * {
+  cursor: grabbing !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+body.is-event-resizing-v,
+body.is-event-resizing-v * {
+  cursor: ns-resize !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+body.is-event-resizing-h,
+body.is-event-resizing-h * {
+  cursor: ew-resize !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+.cal-event-pill.is-dragging-source {
+  opacity: 0.35;
+}
+
+.cal-drag-ghost {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  box-shadow: var(--shadow-md);
+  transform: scale(1.03) rotate(-0.8deg);
+  opacity: 0.96;
+  outline: 1.5px solid var(--ev-color, var(--accent));
+  transition: none !important;
+}
+
+.cal-day-cell.drop-target {
+  background: color-mix(in srgb, var(--accent) 16%, white) !important;
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.cal-allday-bg-cell.drop-target {
+  background: color-mix(in srgb, var(--accent) 18%, white) !important;
+}
+
+.cal-week-event.is-dragging,
+.cal-week-event.is-resizing,
+.cal-allday-event-bar.is-dragging,
+.cal-allday-event-bar.is-resizing {
+  transition: none !important;
+  z-index: 50 !important;
+  box-shadow: var(--shadow-md) !important;
+  outline: 1.5px solid var(--ev-color, var(--accent));
+  opacity: 0.95;
+}
+
+/* Timed event vertical resize handles (top & bottom) */
+.ev-resize-handle {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 5px;
+  cursor: ns-resize;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ev-resize-top { top: 0; }
+.ev-resize-bottom { bottom: 0; height: 6px; }
+
+.ev-resize-handle::after {
+  content: '';
+  width: 24px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--ev-color, var(--accent));
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.cal-week-event:hover .ev-resize-handle::after,
+.cal-week-event.is-resizing .ev-resize-handle::after {
+  opacity: 0.55;
+}
+.ev-resize-handle:hover::after {
+  opacity: 0.95 !important;
+}
+
+/* All-day bar horizontal resize handles (left & right) */
+.cal-allday-event-bar {
+  display: flex;
+  align-items: center;
+}
+.ev-allday-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ev-allday-resize {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  cursor: ew-resize;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ev-allday-resize-left { left: 0; }
+.ev-allday-resize-right { right: 0; }
+.ev-allday-resize::after {
+  content: '';
+  width: 2.5px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--ev-color, var(--accent));
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.cal-allday-event-bar:hover .ev-allday-resize::after,
+.cal-allday-event-bar.is-resizing .ev-allday-resize::after {
+  opacity: 0.65;
+}
+.ev-allday-resize:hover::after {
+  opacity: 1 !important;
+}
+
 .cal-week-event {
   position: absolute;
   left: 3px;

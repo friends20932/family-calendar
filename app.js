@@ -2,7 +2,7 @@
 // app.js — Main application logic
 // ============================================================
 
-import { CalendarRenderer, formatTime } from './calendar.js?v=4';
+import { CalendarRenderer, formatTime } from './calendar.js?v=5';
 import {
   loadEvents, saveEvents, createEvent, updateEvent, deleteEvent,
   getEventsForDate, toDateStr
@@ -77,6 +77,7 @@ function setupCalendar() {
       selectedDate = dateStr;
       openNewEventModal(dateStr, datetime, endDatetime, allDay);
     },
+    onEventDrop: (ev, update) => handleEventDrop(ev, update),
   });
   cal.render();
   updateHeaderTitle();
@@ -127,6 +128,10 @@ function setupCalendar() {
 
   const handleNavMove = (x, y) => {
     if (!isNavDragging) return;
+    if (cal?.isEventDragging()) {
+      isNavDragging = false;
+      return;
+    }
     const dx = dragStartX - x;
     const dy = dragStartY - y;
     if (Math.abs(dx) > 10 || Math.abs(dy) > 10) {
@@ -137,7 +142,7 @@ function setupCalendar() {
   const handleNavEnd = (x, y) => {
     if (!isNavDragging) return;
     isNavDragging = false;
-    if (!navHasMoved) return;
+    if (!navHasMoved || cal?.isEventDragging()) return;
     
     const dx = dragStartX - x;
     const dy = dragStartY - y;
@@ -152,6 +157,7 @@ function setupCalendar() {
 
   // Touch support
   calContainer.addEventListener('touchstart', (e) => {
+    if (e.target.closest('.cal-event-pill, .cal-week-event, .cal-allday-event-bar, .ev-resize-handle, .ev-allday-resize')) return;
     if (e.touches.length === 1) handleNavStart(e.touches[0].clientX, e.touches[0].clientY);
   }, { passive: true });
   calContainer.addEventListener('touchmove', (e) => {
@@ -968,11 +974,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Overlay close
   document.getElementById('modal-overlay')?.addEventListener('click', () => {
+    const repeatWasOpen = document.getElementById('repeat-action-modal')?.classList.contains('open');
     closeModal('event-view-modal');
     closeModal('event-modal');
     closeModal('member-modal');
     closeModal('category-modal');
+    closeModal('repeat-action-modal');
     document.getElementById('day-panel')?.classList.remove('open');
+    if (repeatWasOpen) cal?.render();
   });
 
   document.getElementById('btn-close-view-modal')?.addEventListener('click', () => {
@@ -1566,6 +1575,47 @@ setInterval(() => {
   pullFromGitHub();
 }, 5 * 60 * 1000);
 
+// ── Drag & Drop Event Update ──────────────────────────────────
+function handleEventDrop(ev, { datetime, endDatetime, mode }) {
+  const origEv = loadEvents().find((e) => e.id === ev.id);
+  if (!origEv) {
+    cal?.render();
+    return;
+  }
+
+  if (origEv.repeat && origEv.repeat !== 'none') {
+    editingEventId = origEv.id;
+    editingEvent = origEv;
+    editingEventInstanceDate = ev._displayDate || (origEv.datetime || '').slice(0, 10);
+    const { id, createdAt, ...rest } = origEv;
+    promptRepeatAction('save', { ...rest, datetime, endDatetime });
+    return;
+  }
+
+  updateEvent(origEv.id, { datetime, endDatetime });
+
+  const startD = new Date(datetime.slice(0, 10) + 'T12:00:00');
+  const startLabel = `${startD.getMonth() + 1}/${startD.getDate()}`;
+  const verb = mode === 'resize' ? '已調整' : '已移動';
+
+  if (origEv.allDay) {
+    if (endDatetime && endDatetime.slice(0, 10) !== datetime.slice(0, 10)) {
+      const endD = new Date(endDatetime.slice(0, 10) + 'T12:00:00');
+      const endLabel = `${endD.getMonth() + 1}/${endD.getDate()}`;
+      showToast(`${verb}「${origEv.title}」為 ${startLabel} – ${endLabel}`);
+    } else {
+      showToast(`${verb}「${origEv.title}」至 ${startLabel}`);
+    }
+  } else {
+    const tStart = formatTime(datetime);
+    const tEnd = endDatetime ? `–${formatTime(endDatetime)}` : '';
+    showToast(`${verb}「${origEv.title}」至 ${startLabel} ${tStart}${tEnd}`);
+  }
+
+  refreshAll();
+  syncToGitHub(true);
+}
+
 // ── Repeat Event Action Logic ─────────────────────────────────
 let pendingRepeatAction = null; 
 let pendingRepeatData = null;
@@ -1579,7 +1629,10 @@ function promptRepeatAction(action, data) {
 document.getElementById('btn-repeat-only-this')?.addEventListener('click', () => executeRepeatAction('only-this'));
 document.getElementById('btn-repeat-following')?.addEventListener('click', () => executeRepeatAction('following'));
 document.getElementById('btn-repeat-all')?.addEventListener('click', () => executeRepeatAction('all'));
-document.getElementById('btn-repeat-cancel')?.addEventListener('click', () => closeModal('repeat-action-modal'));
+document.getElementById('btn-repeat-cancel')?.addEventListener('click', () => {
+  closeModal('repeat-action-modal');
+  cal?.render();
+});
 
 function executeRepeatAction(scope) {
   closeModal('repeat-action-modal');
@@ -1602,21 +1655,28 @@ function executeRepeatAction(scope) {
     const data = pendingRepeatData;
     if (scope === 'all') {
       const formDateStr = data.datetime.slice(0, 10);
-      if (formDateStr !== editingEventInstanceDate) {
-        const diffDays = Math.round((new Date(formDateStr) - new Date(editingEventInstanceDate)) / 86400000);
-        const origD = new Date(editingEvent.datetime.slice(0,10) + 'T12:00:00');
-        origD.setDate(origD.getDate() + diffDays);
-        data.datetime = toDateStr(origD) + data.datetime.slice(10);
-        
-        if (data.endDatetime && editingEvent.endDatetime) {
-          const origEndD = new Date(editingEvent.endDatetime.slice(0,10) + 'T12:00:00');
-          origEndD.setDate(origEndD.getDate() + diffDays);
-          data.endDatetime = toDateStr(origEndD) + data.endDatetime.slice(10);
-        }
-      } else {
-        data.datetime = editingEvent.datetime.slice(0, 10) + data.datetime.slice(10);
-        if (data.endDatetime && editingEvent.endDatetime) {
-          data.endDatetime = editingEvent.endDatetime.slice(0, 10) + data.endDatetime.slice(10);
+      const diffDays = formDateStr !== editingEventInstanceDate
+        ? Math.round((new Date(formDateStr + 'T12:00:00') - new Date(editingEventInstanceDate + 'T12:00:00')) / 86400000)
+        : 0;
+      const origD = new Date(editingEvent.datetime.slice(0, 10) + 'T12:00:00');
+      origD.setDate(origD.getDate() + diffDays);
+      const newBaseStartDate = toDateStr(origD);
+
+      if (data.endDatetime) {
+        const spanDays = Math.round(
+          (new Date(data.endDatetime.slice(0, 10) + 'T12:00:00') - new Date(formDateStr + 'T12:00:00')) / 86400000
+        );
+        const origEndD = new Date(newBaseStartDate + 'T12:00:00');
+        origEndD.setDate(origEndD.getDate() + spanDays);
+        data.endDatetime = toDateStr(origEndD) + data.endDatetime.slice(10);
+      }
+      data.datetime = newBaseStartDate + data.datetime.slice(10);
+
+      if (diffDays !== 0) {
+        if (data.repeat === 'weekly' && Array.isArray(data.repeatWeeklyDays) && data.repeatWeeklyDays.length) {
+          data.repeatWeeklyDays = data.repeatWeeklyDays.map(d => (((d + diffDays) % 7) + 7) % 7);
+        } else if (data.repeat === 'monthly') {
+          data.repeatMonthlyDate = origD.getDate();
         }
       }
       updateEvent(editingEventId, data);
