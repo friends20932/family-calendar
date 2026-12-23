@@ -7506,9 +7506,9 @@
     },
     {
       "id": "62db9a0a-e80e-46e4-aa45-1dbfa6232ee9",
-      "title": "朝慶個人私事",
+      "title": "朝慶私事待辦",
       "datetime": "2027-01-06T13:00",
-      "endDatetime": "2027-01-06T17:00",
+      "endDatetime": "2027-01-06T15:00",
       "allDay": false,
       "url": "",
       "description": "",
@@ -7521,10 +7521,10 @@
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-23T04:33:33.870Z"
     }
