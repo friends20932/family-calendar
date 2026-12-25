@@ -7606,6 +7606,33 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-23T04:36:38.721Z"
+    },
+    {
+      "id": "71a906a6-4153-48a1-92f0-e6bb88452e2b",
+      "title": "宥承＆瑾璇結婚聚會",
+      "datetime": "2027-01-23T14:00",
+      "endDatetime": "2027-01-23T16:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "復興大樓5樓",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-25T02:18:21.121Z"
     }
   ],
   "categories": [
@@ -7690,7 +7717,16 @@
       "emoji": "🍮"
     }
   ],
-  "todos": [],
+  "todos": [
+    {
+      "id": "todo_1790757916951_c22w6",
+      "text": "打流感疫苗",
+      "priority": "high",
+      "category": "",
+      "done": false,
+      "createdAt": "2026-09-30T08:45:16.951Z"
+    }
+  ],
   "deletedTodoIds": [
     "todo_1780898283199_cv4to",
     "todo_1780909874416_2qg6o",
