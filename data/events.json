@@ -7877,6 +7877,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-26T15:07:08.639Z"
+    },
+    {
+      "id": "7983cd85-ae18-4a9a-bc03-4d2d755850de",
+      "title": "儆晨生日🎂",
+      "datetime": "2027-02-25T00:00",
+      "endDatetime": "2027-02-25T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "birthday",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-26T15:10:31.701Z"
     }
   ],
   "categories": [
