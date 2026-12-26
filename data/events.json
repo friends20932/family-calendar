@@ -7799,6 +7799,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-26T15:03:35.707Z"
+    },
+    {
+      "id": "03f867cc-7d71-48d3-9a41-43ccca3c8e36",
+      "title": "青少年排+運動相調",
+      "datetime": "2027-01-22T18:00",
+      "endDatetime": "2027-01-22T21:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-26T15:05:15.443Z"
     }
   ],
   "categories": [
