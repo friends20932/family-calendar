@@ -7769,6 +7769,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-26T15:02:15.354Z"
+    },
+    {
+      "id": "8d1d2547-5e37-4746-9a2a-c556316ce07e",
+      "title": "錄影訓練",
+      "datetime": "2027-01-15T19:30",
+      "endDatetime": "2027-01-15T21:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-26T15:02:55.807Z"
     }
   ],
   "categories": [
