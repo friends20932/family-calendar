@@ -7691,6 +7691,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-26T14:58:22.708Z"
+    },
+    {
+      "id": "496adda4-49fc-4f49-9d7b-e607939b11ea",
+      "title": "整理行李",
+      "datetime": "2026-12-31T00:00",
+      "endDatetime": "2026-12-31T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "family",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-26T14:58:54.704Z"
     }
   ],
   "categories": [
