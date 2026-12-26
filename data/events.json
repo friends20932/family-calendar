@@ -7824,6 +7824,33 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-26T15:05:15.443Z"
+    },
+    {
+      "id": "41597021-7d7c-46ac-b4f6-019f017f758d",
+      "title": "朝慶公司尾牙",
+      "datetime": "2027-01-29T18:00",
+      "endDatetime": "2027-01-29T21:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "金典酒店栢麗廳",
+      "category": "work",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-26T15:06:21.773Z"
     }
   ],
   "categories": [
