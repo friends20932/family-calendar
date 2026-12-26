@@ -2873,12 +2873,15 @@
         "b1c23456-0000-0000-0000-000000000001"
       ],
       "reminder": "none",
-      "repeat": "none",
-      "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
-      "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeat": "weekly",
+      "repeatEndType": "date",
+      "repeatEndDate": "2027-01-17",
+      "repeatEndCount": "10",
+      "repeatWeeklyDays": [
+        6,
+        0
+      ],
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-06-30T16:30:54.854Z"
     },
