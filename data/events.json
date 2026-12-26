@@ -6676,7 +6676,7 @@
     },
     {
       "id": "6fafce7d-48aa-48bb-b02c-2524cd795441",
-      "title": "回基隆（拿搖搖椅）",
+      "title": "回基隆",
       "datetime": "2027-01-01T00:00",
       "endDatetime": "2027-01-04T00:00",
       "allDay": true,
@@ -6694,10 +6694,10 @@
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-11-26T08:55:39.097Z"
     },
