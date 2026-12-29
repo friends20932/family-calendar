@@ -7979,6 +7979,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-29T02:27:59.012Z"
+    },
+    {
+      "id": "b37e6f10-555a-4959-9c95-a325c029b932",
+      "title": "恩言出遊",
+      "datetime": "2027-03-07T00:00",
+      "endDatetime": "2027-03-07T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "費用$550",
+      "location": "大甲葵海農場",
+      "category": "school",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000002"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-29T02:28:41.521Z"
     }
   ],
   "categories": [
