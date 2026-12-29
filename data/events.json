@@ -7955,6 +7955,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-26T15:12:20.794Z"
+    },
+    {
+      "id": "c3da3797-16e7-4f22-a594-baa247e08c0d",
+      "title": "全台中事奉特會",
+      "datetime": "2027-03-06T09:00",
+      "endDatetime": "2027-03-06T10:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-29T02:27:59.012Z"
     }
   ],
   "categories": [
@@ -8039,16 +8063,7 @@
       "emoji": "🍮"
     }
   ],
-  "todos": [
-    {
-      "id": "todo_1790757916951_c22w6",
-      "text": "打流感疫苗",
-      "priority": "high",
-      "category": "",
-      "done": false,
-      "createdAt": "2026-09-30T08:45:16.951Z"
-    }
-  ],
+  "todos": [],
   "deletedTodoIds": [
     "todo_1780898283199_cv4to",
     "todo_1780909874416_2qg6o",
