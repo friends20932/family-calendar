@@ -7982,7 +7982,7 @@
     },
     {
       "id": "b37e6f10-555a-4959-9c95-a325c029b932",
-      "title": "恩言出遊",
+      "title": "恩言中班出遊",
       "datetime": "2027-03-07T00:00",
       "endDatetime": "2027-03-07T00:00",
       "allDay": true,
@@ -7997,10 +7997,10 @@
       "reminder": "30",
       "repeat": "none",
       "repeatEndType": "never",
-      "repeatEndDate": null,
-      "repeatEndCount": 10,
+      "repeatEndDate": "",
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-29T02:28:41.521Z"
     }
