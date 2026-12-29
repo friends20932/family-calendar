@@ -7669,7 +7669,9 @@
         4
       ],
       "repeatMonthlyDate": 1,
-      "excludeDates": [],
+      "excludeDates": [
+        "2027-01-11"
+      ],
       "createdAt": "2026-12-26T14:58:22.708Z"
     },
     {
