@@ -8060,6 +8060,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-30T01:34:48.324Z"
+    },
+    {
+      "id": "bc86665e-6d2e-46ab-ab95-fc8279159595",
+      "title": "主日司琴服事",
+      "datetime": "2027-03-21T09:00",
+      "endDatetime": "2027-03-21T10:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-30T01:35:23.247Z"
     }
   ],
   "categories": [
