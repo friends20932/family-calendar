@@ -7558,7 +7558,9 @@
         0
       ],
       "repeatMonthlyDate": "1",
-      "excludeDates": [],
+      "excludeDates": [
+        "2026-12-30"
+      ],
       "createdAt": "2026-12-23T04:35:47.606Z"
     },
     {
@@ -8005,6 +8007,35 @@
       "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-29T02:28:41.521Z"
+    },
+    {
+      "id": "c9883fc2-d311-4836-9c04-d783858fde1b",
+      "title": "登峰計劃－舊約追求",
+      "datetime": "2027-01-01T19:30",
+      "endDatetime": "2027-01-01T20:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "none",
+      "repeat": "none",
+      "repeatEndType": "date",
+      "repeatEndDate": "2027-12-31",
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [
+        3,
+        0
+      ],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [
+        "2026-12-30"
+      ],
+      "createdAt": "2026-12-30T00:41:57.878Z"
     }
   ],
   "categories": [
