@@ -8132,6 +8132,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-30T01:37:00.635Z"
+    },
+    {
+      "id": "861a3ede-fb16-4c70-aaf0-0ffa8098c7f8",
+      "title": "主日幼兒班服事",
+      "datetime": "2027-06-13T09:00",
+      "endDatetime": "2027-06-13T00:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-30T01:37:30.224Z"
     }
   ],
   "categories": [
