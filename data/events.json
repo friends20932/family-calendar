@@ -8419,6 +8419,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:44:14.550Z"
+    },
+    {
+      "id": "d279d060-cc0e-4961-85d2-95a02e18b4b0",
+      "title": "青職福音聚會",
+      "datetime": "2027-05-15T00:00",
+      "endDatetime": "2027-05-15T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:44:30.882Z"
     }
   ],
   "categories": [
