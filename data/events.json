@@ -8662,6 +8662,28 @@
       "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-31T01:49:16.767Z"
+    },
+    {
+      "id": "9ecd3246-76fc-4812-9604-376d7072ea38",
+      "title": "小六升國一生命成長園",
+      "datetime": "2027-07-30T00:00",
+      "endDatetime": "2027-07-31T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:50:09.975Z"
     }
   ],
   "categories": [
