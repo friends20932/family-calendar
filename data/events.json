@@ -8178,8 +8178,36 @@
       "repeatEndCount": 4,
       "repeatWeeklyDays": [],
       "repeatMonthlyDate": 21,
-      "excludeDates": [],
+      "excludeDates": [
+        "2027-04-21"
+      ],
       "createdAt": "2026-12-31T01:37:21.979Z"
+    },
+    {
+      "id": "f392a0ed-1391-440e-81df-71e8d854dec5",
+      "title": "春季弟兄成全",
+      "datetime": "2027-04-18T15:30",
+      "endDatetime": "2027-04-18T17:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "count",
+      "repeatEndDate": null,
+      "repeatEndCount": 4,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 21,
+      "excludeDates": [
+        "2027-04-21"
+      ],
+      "createdAt": "2026-12-31T01:37:30.249Z"
     }
   ],
   "categories": [
