@@ -8644,19 +8644,22 @@
       "url": "",
       "description": "",
       "location": "",
-      "category": "family",
+      "category": "church",
       "color": null,
-      "memberIds": [],
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
       "reminder": "30",
       "repeat": "weekly",
       "repeatEndType": "date",
       "repeatEndDate": "2027-08-01",
-      "repeatEndCount": 10,
+      "repeatEndCount": "10",
       "repeatWeeklyDays": [
         6,
         0
       ],
-      "repeatMonthlyDate": 1,
+      "repeatMonthlyDate": "1",
       "excludeDates": [],
       "createdAt": "2026-12-31T01:49:16.767Z"
     }
