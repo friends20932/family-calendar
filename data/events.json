@@ -8293,6 +8293,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:40:37.566Z"
+    },
+    {
+      "id": "e1078f16-10ae-4460-baf6-00f1078778d9",
+      "title": "兒童福音研討暨親子日預備交通",
+      "datetime": "2027-03-20T09:30",
+      "endDatetime": "2027-03-20T11:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "線上交通",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:41:13.434Z"
     }
   ],
   "categories": [
