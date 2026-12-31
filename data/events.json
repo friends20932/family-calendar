@@ -8370,6 +8370,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:42:45.040Z"
+    },
+    {
+      "id": "b4fc6a72-2049-4e97-9988-635425e81c82",
+      "title": "國高中分年級相調暨服事者交通",
+      "datetime": "2027-04-10T13:30",
+      "endDatetime": "2027-04-10T15:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "復興大樓",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:43:19.735Z"
     }
   ],
   "categories": [
