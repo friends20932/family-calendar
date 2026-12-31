@@ -8156,6 +8156,30 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-30T01:37:30.224Z"
+    },
+    {
+      "id": "5fc932b4-81bd-4038-8d75-efa766daae55",
+      "title": "春季弟兄成全",
+      "datetime": "2027-03-21T15:30",
+      "endDatetime": "2027-03-21T17:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96"
+      ],
+      "reminder": "30",
+      "repeat": "monthly",
+      "repeatEndType": "count",
+      "repeatEndDate": null,
+      "repeatEndCount": 4,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 21,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:37:21.979Z"
     }
   ],
   "categories": [
@@ -8240,16 +8264,7 @@
       "emoji": "🍮"
     }
   ],
-  "todos": [
-    {
-      "id": "todo_1790757916951_c22w6",
-      "text": "打流感疫苗",
-      "priority": "high",
-      "category": "",
-      "done": false,
-      "createdAt": "2026-09-30T08:45:16.951Z"
-    }
-  ],
+  "todos": [],
   "deletedTodoIds": [
     "todo_1780898283199_cv4to",
     "todo_1780909874416_2qg6o",
