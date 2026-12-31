@@ -8317,6 +8317,34 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:41:13.434Z"
+    },
+    {
+      "id": "d3de706b-c329-4529-ada4-bf26f2ce3fc9",
+      "title": "青職事奉相調交通",
+      "datetime": "2027-03-28T15:00",
+      "endDatetime": "2027-03-28T17:00",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003",
+        "8e7b5f3e-5f42-4d75-a18c-afeb0a05c6a6"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:41:51.415Z"
     }
   ],
   "categories": [
