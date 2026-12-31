@@ -8634,6 +8634,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:48:29.340Z"
+    },
+    {
+      "id": "ed200e7c-48a9-40f9-8c14-7af49d6443cf",
+      "title": "夏季錄影訓練",
+      "datetime": "2027-07-24T00:00",
+      "endDatetime": "2027-07-25T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "family",
+      "color": null,
+      "memberIds": [],
+      "reminder": "30",
+      "repeat": "weekly",
+      "repeatEndType": "date",
+      "repeatEndDate": "2027-08-01",
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [
+        6,
+        0
+      ],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:49:16.767Z"
     }
   ],
   "categories": [
