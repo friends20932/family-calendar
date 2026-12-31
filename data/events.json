@@ -8444,6 +8444,31 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:44:30.882Z"
+    },
+    {
+      "id": "c4f69cef-b7b5-462e-9a27-b835c375a61a",
+      "title": "青少年集中福音收割聚會",
+      "datetime": "2027-05-21T17:00",
+      "endDatetime": "2027-05-21T19:30",
+      "allDay": false,
+      "url": "",
+      "description": "",
+      "location": "復興大樓2樓",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:44:54.569Z"
     }
   ],
   "categories": [
