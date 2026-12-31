@@ -8497,6 +8497,34 @@
       "repeatMonthlyDate": 1,
       "excludeDates": [],
       "createdAt": "2026-12-31T01:45:52.500Z"
+    },
+    {
+      "id": "edb14269-2284-45a7-8be3-39d4de394fe0",
+      "title": "高三畢業生特會暨畢業聚會",
+      "datetime": "2027-06-10T00:00",
+      "endDatetime": "2027-06-12T00:00",
+      "allDay": true,
+      "url": "",
+      "description": "",
+      "location": "",
+      "category": "church",
+      "color": null,
+      "memberIds": [
+        "8fd52380-c506-4a41-9302-e38ea61fff96",
+        "b1c23456-0000-0000-0000-000000000001",
+        "b1c23456-0000-0000-0000-000000000002",
+        "b1c23456-0000-0000-0000-000000000003",
+        "8e7b5f3e-5f42-4d75-a18c-afeb0a05c6a6"
+      ],
+      "reminder": "30",
+      "repeat": "none",
+      "repeatEndType": "never",
+      "repeatEndDate": null,
+      "repeatEndCount": 10,
+      "repeatWeeklyDays": [],
+      "repeatMonthlyDate": 1,
+      "excludeDates": [],
+      "createdAt": "2026-12-31T01:46:33.552Z"
     }
   ],
   "categories": [
